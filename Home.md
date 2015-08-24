@@ -10,5 +10,6 @@ Crimson is not one of your usual ROMs. It's not made to just be installed and us
 ## What you need
 You will need a few things to get started with Crimson:
 * A PC (a linux-running machine would be awesome ;))
+* About 10GB of RAM or swap
 * Some experience with setting up build environments
 * Basic knowledge about flashing/recovering etc. Android
